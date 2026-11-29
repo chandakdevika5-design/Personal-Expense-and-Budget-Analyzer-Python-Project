@@ -1,0 +1,2 @@
+# Personal-Expense-and-Budget-Analyzer-Python-Project
+Personal Expense and Budget Analyzer developed in Python. It uses a menu-driven interface and CSV files for persistent storage. A user can add or view transactions, see monthly income/expenses/savings, analyse expense categories, set category budgets, receive four rule-based budget alerts, compare two months, and generate a text report or chart.
